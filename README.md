@@ -122,7 +122,7 @@ Connections                   ttl     opn     rt1     rt5     p50     p90
                               1957    0       0.04    0.03    0.01    89.93
 ```
 
-3. Open the [PowerSync Dashboard](https://powersync.journeyapps.com/) and paste the `Forwarding` URL starting with HTTPS into the Client Auth tab of your PowerSync instance e.g.
+3. Open the [PowerSync Dashboard](https://dashboard.powersync.com/) and paste the `Forwarding` URL starting with HTTPS into the Client Auth tab of your PowerSync instance e.g.
 
 ```
 JWKS URI
